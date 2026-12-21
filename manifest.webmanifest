@@ -1,0 +1,17 @@
+{
+  "name": "Darkside Studio CRM",
+  "short_name": "Darkside CRM",
+  "description": "Artist relationships, projects, bookings, and follow-ups for Darkside Music Studio.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f4",
+  "theme_color": "#11110f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
